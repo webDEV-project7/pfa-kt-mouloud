@@ -1,0 +1,657 @@
+[
+ {
+  "prerequisite": "addition",
+  "skill": "subtraction",
+  "reason": "Subtraction is the inverse of addition"
+ },
+ {
+  "prerequisite": "addition",
+  "skill": "multiplication",
+  "reason": "Multiplication is repeated addition"
+ },
+ {
+  "prerequisite": "addition",
+  "skill": "application: multi-column addition",
+  "reason": "Multi-column addition applies basic addition"
+ },
+ {
+  "prerequisite": "subtraction",
+  "skill": "application: multi-column subtraction",
+  "reason": "Multi-column subtraction applies basic subtraction"
+ },
+ {
+  "prerequisite": "multiplication",
+  "skill": "application: simple multiplication",
+  "reason": "Applied version of multiplication"
+ },
+ {
+  "prerequisite": "multiplication",
+  "skill": "division",
+  "reason": "Division is the inverse of multiplication"
+ },
+ {
+  "prerequisite": "multiplication",
+  "skill": "exponents",
+  "reason": "Exponents are repeated multiplication"
+ },
+ {
+  "prerequisite": "subtraction",
+  "skill": "simple-calculation",
+  "reason": "Basic operations needed for calculations"
+ },
+ {
+  "prerequisite": "division",
+  "skill": "simple-calculation",
+  "reason": "Basic operations needed for calculations"
+ },
+ {
+  "prerequisite": "division",
+  "skill": "order-of-operations",
+  "reason": "Must know operations before ordering them"
+ },
+ {
+  "prerequisite": "exponents",
+  "skill": "order-of-operations",
+  "reason": "Exponents are part of order of operations"
+ },
+ {
+  "prerequisite": "order-of-operations",
+  "skill": "application: order of operations",
+  "reason": "Applied version of order of operations"
+ },
+ {
+  "prerequisite": "division",
+  "skill": "divisibility",
+  "reason": "Divisibility is defined through division"
+ },
+ {
+  "prerequisite": "divisibility",
+  "skill": "prime-number",
+  "reason": "Primes are defined by divisibility"
+ },
+ {
+  "prerequisite": "divisibility",
+  "skill": "least-common-multiple",
+  "reason": "LCM relies on multiples and divisibility"
+ },
+ {
+  "prerequisite": "exponents",
+  "skill": "square-root",
+  "reason": "Square root is the inverse of squaring"
+ },
+ {
+  "prerequisite": "exponents",
+  "skill": "scientific-notation",
+  "reason": "Scientific notation uses powers of ten"
+ },
+ {
+  "prerequisite": "multiplying-decimals",
+  "skill": "scientific-notation",
+  "reason": "Coefficients are decimal numbers"
+ },
+ {
+  "prerequisite": "number-line",
+  "skill": "ordering-numbers",
+  "reason": "Order is read on the number line"
+ },
+ {
+  "prerequisite": "number-line",
+  "skill": "interpreting-numberline",
+  "reason": "Interpretation requires number line basics"
+ },
+ {
+  "prerequisite": "number-line",
+  "skill": "integers",
+  "reason": "Negative numbers extend the number line"
+ },
+ {
+  "prerequisite": "ordering-numbers",
+  "skill": "rounding",
+  "reason": "Rounding compares numbers to nearby values"
+ },
+ {
+  "prerequisite": "integers",
+  "skill": "multiplying-positive-negative-numbers",
+  "reason": "Need negative numbers first"
+ },
+ {
+  "prerequisite": "multiplication",
+  "skill": "multiplying-positive-negative-numbers",
+  "reason": "Extends multiplication to signed numbers"
+ },
+ {
+  "prerequisite": "division",
+  "skill": "fractions",
+  "reason": "A fraction represents a division"
+ },
+ {
+  "prerequisite": "fractions",
+  "skill": "reduce-fraction",
+  "reason": "Simplifying requires understanding fractions"
+ },
+ {
+  "prerequisite": "divisibility",
+  "skill": "reduce-fraction",
+  "reason": "Reducing uses common divisors"
+ },
+ {
+  "prerequisite": "fractions",
+  "skill": "comparing-fractions",
+  "reason": "Must understand fractions to compare them"
+ },
+ {
+  "prerequisite": "least-common-multiple",
+  "skill": "comparing-fractions",
+  "reason": "Common denominators use the LCM"
+ },
+ {
+  "prerequisite": "fractions",
+  "skill": "fraction-multiplication",
+  "reason": "Must understand fractions first"
+ },
+ {
+  "prerequisite": "fractions",
+  "skill": "reciprocal",
+  "reason": "Reciprocal flips a fraction"
+ },
+ {
+  "prerequisite": "fraction-multiplication",
+  "skill": "fraction-division",
+  "reason": "Dividing fractions means multiplying"
+ },
+ {
+  "prerequisite": "reciprocal",
+  "skill": "fraction-division",
+  "reason": "Divide by multiplying by the reciprocal"
+ },
+ {
+  "prerequisite": "fraction-multiplication",
+  "skill": "of-means-multiply",
+  "reason": "'Of' means multiplying fractions"
+ },
+ {
+  "prerequisite": "addition",
+  "skill": "adding-decimals",
+  "reason": "Extends addition to decimals"
+ },
+ {
+  "prerequisite": "subtraction",
+  "skill": "subtracting-decimals",
+  "reason": "Extends subtraction to decimals"
+ },
+ {
+  "prerequisite": "multiplication",
+  "skill": "multiplying-decimals",
+  "reason": "Extends multiplication to decimals"
+ },
+ {
+  "prerequisite": "division",
+  "skill": "divide-decimals",
+  "reason": "Extends division to decimals"
+ },
+ {
+  "prerequisite": "fractions",
+  "skill": "fraction-decimals-percents",
+  "reason": "Decimals and percents represent fractions"
+ },
+ {
+  "prerequisite": "fraction-decimals-percents",
+  "skill": "equivalent-fractions-decimals-percents",
+  "reason": "Converting between the three forms"
+ },
+ {
+  "prerequisite": "fraction-decimals-percents",
+  "skill": "percents",
+  "reason": "Percent is a fraction of 100"
+ },
+ {
+  "prerequisite": "percents",
+  "skill": "percent-of",
+  "reason": "Must understand percents first"
+ },
+ {
+  "prerequisite": "of-means-multiply",
+  "skill": "percent-of",
+  "reason": "Percent of a number is multiplication"
+ },
+ {
+  "prerequisite": "percent-of",
+  "skill": "finding-percents",
+  "reason": "Finding percents builds on percent of"
+ },
+ {
+  "prerequisite": "percent-of",
+  "skill": "application: finding percentage of a number",
+  "reason": "Applied version of percent of"
+ },
+ {
+  "prerequisite": "percent-of",
+  "skill": "discount",
+  "reason": "Discount is a percent of a price"
+ },
+ {
+  "prerequisite": "subtracting-decimals",
+  "skill": "discount",
+  "reason": "Subtract the discount from the price"
+ },
+ {
+  "prerequisite": "fractions",
+  "skill": "rate",
+  "reason": "A rate is a ratio of quantities"
+ },
+ {
+  "prerequisite": "rate",
+  "skill": "rate-with-distance-and-time",
+  "reason": "Speed is a specific rate"
+ },
+ {
+  "prerequisite": "rate",
+  "skill": "proportion",
+  "reason": "Proportions compare equal rates"
+ },
+ {
+  "prerequisite": "fraction-multiplication",
+  "skill": "proportion",
+  "reason": "Solving proportions uses cross multiplication"
+ },
+ {
+  "prerequisite": "division",
+  "skill": "unit-conversion",
+  "reason": "Conversion uses multiplying and dividing"
+ },
+ {
+  "prerequisite": "measurement",
+  "skill": "unit-conversion",
+  "reason": "Need measurement units first"
+ },
+ {
+  "prerequisite": "unit-conversion",
+  "skill": "linear-area-volume-conversion",
+  "reason": "Extends conversion to area and volume"
+ },
+ {
+  "prerequisite": "surface-area-and-volume",
+  "skill": "linear-area-volume-conversion",
+  "reason": "Need area and volume concepts"
+ },
+ {
+  "prerequisite": "addition",
+  "skill": "perimeter",
+  "reason": "Perimeter is a sum of sides"
+ },
+ {
+  "prerequisite": "measurement",
+  "skill": "perimeter",
+  "reason": "Perimeter measures lengths"
+ },
+ {
+  "prerequisite": "multiplication",
+  "skill": "area-concept",
+  "reason": "Area counts unit squares by multiplying"
+ },
+ {
+  "prerequisite": "measurement",
+  "skill": "area-concept",
+  "reason": "Area is a measurement"
+ },
+ {
+  "prerequisite": "area-concept",
+  "skill": "area",
+  "reason": "Formulas build on the area concept"
+ },
+ {
+  "prerequisite": "division",
+  "skill": "meaning-of-pi",
+  "reason": "Pi is circumference divided by diameter"
+ },
+ {
+  "prerequisite": "properties-of-geometric-figures",
+  "skill": "meaning-of-pi",
+  "reason": "Need circle properties"
+ },
+ {
+  "prerequisite": "meaning-of-pi",
+  "skill": "circumference",
+  "reason": "Circumference formula uses pi"
+ },
+ {
+  "prerequisite": "multiplying-decimals",
+  "skill": "circumference",
+  "reason": "Computing with pi uses decimals"
+ },
+ {
+  "prerequisite": "meaning-of-pi",
+  "skill": "area-of-circle",
+  "reason": "Circle area formula uses pi"
+ },
+ {
+  "prerequisite": "area",
+  "skill": "area-of-circle",
+  "reason": "Extends area to circles"
+ },
+ {
+  "prerequisite": "exponents",
+  "skill": "area-of-circle",
+  "reason": "Formula squares the radius"
+ },
+ {
+  "prerequisite": "properties-of-geometric-figures",
+  "skill": "properties-of-solids",
+  "reason": "Solids extend plane figures"
+ },
+ {
+  "prerequisite": "area",
+  "skill": "surface-area-and-volume",
+  "reason": "Surface area sums face areas"
+ },
+ {
+  "prerequisite": "properties-of-solids",
+  "skill": "surface-area-and-volume",
+  "reason": "Need to know solid shapes"
+ },
+ {
+  "prerequisite": "properties-of-geometric-figures",
+  "skill": "isosceles-triangle",
+  "reason": "Isosceles is a triangle type"
+ },
+ {
+  "prerequisite": "isosceles-triangle",
+  "skill": "application: isosceles triangle",
+  "reason": "Applied version of isosceles triangle"
+ },
+ {
+  "prerequisite": "sum-of-interior-angles-triangle",
+  "skill": "application: isosceles triangle",
+  "reason": "Finding angles uses angle sum"
+ },
+ {
+  "prerequisite": "properties-of-geometric-figures",
+  "skill": "sum-of-interior-angles-triangle",
+  "reason": "Need triangle properties"
+ },
+ {
+  "prerequisite": "subtraction",
+  "skill": "sum-of-interior-angles-triangle",
+  "reason": "Missing angle found by subtraction"
+ },
+ {
+  "prerequisite": "sum-of-interior-angles-triangle",
+  "skill": "sum-of-interior-angles-more-than-3-sides",
+  "reason": "Polygons split into triangles"
+ },
+ {
+  "prerequisite": "multiplication",
+  "skill": "sum-of-interior-angles-more-than-3-sides",
+  "reason": "Formula (n-2) x 180"
+ },
+ {
+  "prerequisite": "properties-of-geometric-figures",
+  "skill": "supplementary-angles",
+  "reason": "Need angle basics"
+ },
+ {
+  "prerequisite": "subtraction",
+  "skill": "supplementary-angles",
+  "reason": "Find complement to 180 by subtraction"
+ },
+ {
+  "prerequisite": "supplementary-angles",
+  "skill": "transversals",
+  "reason": "Transversal angles are often supplementary"
+ },
+ {
+  "prerequisite": "properties-of-geometric-figures",
+  "skill": "triangle-inequality",
+  "reason": "Need triangle properties"
+ },
+ {
+  "prerequisite": "inequalities",
+  "skill": "triangle-inequality",
+  "reason": "Rule is stated as an inequality"
+ },
+ {
+  "prerequisite": "properties-of-geometric-figures",
+  "skill": "congruence",
+  "reason": "Congruence compares figures"
+ },
+ {
+  "prerequisite": "congruence",
+  "skill": "similar-triangles",
+  "reason": "Similarity generalizes congruence"
+ },
+ {
+  "prerequisite": "proportion",
+  "skill": "similar-triangles",
+  "reason": "Similar sides are proportional"
+ },
+ {
+  "prerequisite": "square-root",
+  "skill": "pythagorean-theorem",
+  "reason": "Finding a side needs square roots"
+ },
+ {
+  "prerequisite": "properties-of-geometric-figures",
+  "skill": "pythagorean-theorem",
+  "reason": "Need right triangle properties"
+ },
+ {
+  "prerequisite": "point-plotting",
+  "skill": "transformations-rotations",
+  "reason": "Rotations are done on coordinates"
+ },
+ {
+  "prerequisite": "congruence",
+  "skill": "transformations-rotations",
+  "reason": "Rotations preserve congruence"
+ },
+ {
+  "prerequisite": "integers",
+  "skill": "point-plotting",
+  "reason": "Coordinates include negative numbers"
+ },
+ {
+  "prerequisite": "point-plotting",
+  "skill": "application: read points",
+  "reason": "Reading points applies plotting"
+ },
+ {
+  "prerequisite": "point-plotting",
+  "skill": "application: compare points",
+  "reason": "Must locate points first"
+ },
+ {
+  "prerequisite": "ordering-numbers",
+  "skill": "application: compare points",
+  "reason": "Compare coordinates by ordering"
+ },
+ {
+  "prerequisite": "point-plotting",
+  "skill": "reading-graph",
+  "reason": "Reading graphs requires coordinates"
+ },
+ {
+  "prerequisite": "reading-graph",
+  "skill": "graph interpretation",
+  "reason": "Interpretation builds on reading graphs"
+ },
+ {
+  "prerequisite": "graph interpretation",
+  "skill": "graph-shape",
+  "reason": "Shape analysis needs interpretation"
+ },
+ {
+  "prerequisite": "percents",
+  "skill": "circle-graph",
+  "reason": "Circle graph sectors are percents"
+ },
+ {
+  "prerequisite": "reading-graph",
+  "skill": "circle-graph",
+  "reason": "Circle graph is a graph type"
+ },
+ {
+  "prerequisite": "ordering-numbers",
+  "skill": "stem-and-leaf-plot",
+  "reason": "Stem-and-leaf orders data"
+ },
+ {
+  "prerequisite": "multiplication",
+  "skill": "combinatorics",
+  "reason": "Counting principle uses multiplication"
+ },
+ {
+  "prerequisite": "fractions",
+  "skill": "probability",
+  "reason": "Probabilities are expressed as fractions"
+ },
+ {
+  "prerequisite": "combinatorics",
+  "skill": "probability",
+  "reason": "Count outcomes to compute probability"
+ },
+ {
+  "prerequisite": "division",
+  "skill": "mean",
+  "reason": "Mean divides the sum by the count"
+ },
+ {
+  "prerequisite": "ordering-numbers",
+  "skill": "median",
+  "reason": "Median requires ordering data"
+ },
+ {
+  "prerequisite": "mean",
+  "skill": "statistics",
+  "reason": "Mean is a basic statistic"
+ },
+ {
+  "prerequisite": "median",
+  "skill": "statistics",
+  "reason": "Median is a basic statistic"
+ },
+ {
+  "prerequisite": "mode",
+  "skill": "statistics",
+  "reason": "Mode is a basic statistic"
+ },
+ {
+  "prerequisite": "order-of-operations",
+  "skill": "algebra symbolization",
+  "reason": "Expressions follow order of operations"
+ },
+ {
+  "prerequisite": "algebra symbolization",
+  "skill": "symbolization-articulation",
+  "reason": "Articulating needs symbolization"
+ },
+ {
+  "prerequisite": "algebra symbolization",
+  "skill": "making-sense-of-expressions-and-equations",
+  "reason": "Need to write expressions first"
+ },
+ {
+  "prerequisite": "algebra symbolization",
+  "skill": "substitution",
+  "reason": "Substitute values into symbolic expressions"
+ },
+ {
+  "prerequisite": "substitution",
+  "skill": "evaluating-functions",
+  "reason": "Evaluating a function is substitution"
+ },
+ {
+  "prerequisite": "making-sense-of-expressions-and-equations",
+  "skill": "equation-concept",
+  "reason": "Equations are built from expressions"
+ },
+ {
+  "prerequisite": "making-sense-of-expressions-and-equations",
+  "skill": "algebraic-manipulation",
+  "reason": "Manipulating requires understanding expressions"
+ },
+ {
+  "prerequisite": "multiplying-positive-negative-numbers",
+  "skill": "algebraic-manipulation",
+  "reason": "Manipulation involves signed numbers"
+ },
+ {
+  "prerequisite": "equation-concept",
+  "skill": "equation-solving",
+  "reason": "Must understand equations to solve them"
+ },
+ {
+  "prerequisite": "algebraic-manipulation",
+  "skill": "equation-solving",
+  "reason": "Solving uses algebraic manipulation"
+ },
+ {
+  "prerequisite": "ordering-numbers",
+  "skill": "inequalities",
+  "reason": "Inequalities express order"
+ },
+ {
+  "prerequisite": "inequalities",
+  "skill": "inequality-solving",
+  "reason": "Must understand inequalities first"
+ },
+ {
+  "prerequisite": "equation-solving",
+  "skill": "inequality-solving",
+  "reason": "Same steps as equation solving"
+ },
+ {
+  "prerequisite": "order-of-operations",
+  "skill": "application: compare expressions",
+  "reason": "Evaluate expressions before comparing"
+ },
+ {
+  "prerequisite": "inequalities",
+  "skill": "application: compare expressions",
+  "reason": "Comparison uses inequality symbols"
+ },
+ {
+  "prerequisite": "addition",
+  "skill": "pattern-finding",
+  "reason": "Simple patterns are additive sequences"
+ },
+ {
+  "prerequisite": "pattern-finding",
+  "skill": "inducing-functions",
+  "reason": "Functions are induced from patterns"
+ },
+ {
+  "prerequisite": "algebra symbolization",
+  "skill": "inducing-functions",
+  "reason": "The rule is written symbolically"
+ },
+ {
+  "prerequisite": "rate",
+  "skill": "slope",
+  "reason": "Slope is a rate of change"
+ },
+ {
+  "prerequisite": "point-plotting",
+  "skill": "slope",
+  "reason": "Slope uses points on a plane"
+ },
+ {
+  "prerequisite": "slope",
+  "skill": "application: find slope in graph",
+  "reason": "Applied version of slope"
+ },
+ {
+  "prerequisite": "reading-graph",
+  "skill": "application: find slope in graph",
+  "reason": "Must read the graph"
+ },
+ {
+  "prerequisite": "slope",
+  "skill": "interpreting-linear-equations",
+  "reason": "Slope is a key part of linear equations"
+ },
+ {
+  "prerequisite": "evaluating-functions",
+  "skill": "interpreting-linear-equations",
+  "reason": "Linear equations are functions"
+ }
+]

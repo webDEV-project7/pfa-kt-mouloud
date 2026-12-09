@@ -1,0 +1,21 @@
+prerequisite,skill,reason,correct
+division,simple-calculation,Basic operations needed for calculations,1
+subtraction,application: multi-column subtraction,Multi-column subtraction applies basic subtraction,1
+fraction-decimals-percents,equivalent-fractions-decimals-percents,Converting between the three forms,0
+square-root,pythagorean-theorem,Finding a side needs square roots,1
+exponents,order-of-operations,Exponents are part of order of operations,1
+combinatorics,probability,Count outcomes to compute probability,0
+ordering-numbers,rounding,Rounding compares numbers to nearby values,1
+percent-of,finding-percents,Finding percents builds on percent of,1
+isosceles-triangle,application: isosceles triangle,Applied version of isosceles triangle,1
+proportion,similar-triangles,Similar sides are proportional,1
+algebraic-manipulation,equation-solving,Solving uses algebraic manipulation,1
+reading-graph,graph interpretation,Interpretation builds on reading graphs,1
+fractions,reduce-fraction,Simplifying requires understanding fractions,1
+subtraction,subtracting-decimals,Extends subtraction to decimals,1
+number-line,integers,Negative numbers extend the number line,1
+percents,circle-graph,Circle graph sectors are percents,1
+substitution,evaluating-functions,Evaluating a function is substitution,1
+sum-of-interior-angles-triangle,sum-of-interior-angles-more-than-3-sides,Polygons split into triangles,1
+least-common-multiple,comparing-fractions,Common denominators use the LCM,1
+area,surface-area-and-volume,Surface area sums face areas,1

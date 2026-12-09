@@ -1,0 +1,132 @@
+prerequisite,skill,reason
+addition,subtraction,Subtraction is the inverse of addition
+addition,multiplication,Multiplication is repeated addition
+addition,application: multi-column addition,Multi-column addition applies basic addition
+subtraction,application: multi-column subtraction,Multi-column subtraction applies basic subtraction
+multiplication,application: simple multiplication,Applied version of multiplication
+multiplication,division,Division is the inverse of multiplication
+multiplication,exponents,Exponents are repeated multiplication
+subtraction,simple-calculation,Basic operations needed for calculations
+division,simple-calculation,Basic operations needed for calculations
+division,order-of-operations,Must know operations before ordering them
+exponents,order-of-operations,Exponents are part of order of operations
+order-of-operations,application: order of operations,Applied version of order of operations
+division,divisibility,Divisibility is defined through division
+divisibility,prime-number,Primes are defined by divisibility
+divisibility,least-common-multiple,LCM relies on multiples and divisibility
+exponents,square-root,Square root is the inverse of squaring
+exponents,scientific-notation,Scientific notation uses powers of ten
+multiplying-decimals,scientific-notation,Coefficients are decimal numbers
+number-line,ordering-numbers,Order is read on the number line
+number-line,interpreting-numberline,Interpretation requires number line basics
+number-line,integers,Negative numbers extend the number line
+ordering-numbers,rounding,Rounding compares numbers to nearby values
+integers,multiplying-positive-negative-numbers,Need negative numbers first
+multiplication,multiplying-positive-negative-numbers,Extends multiplication to signed numbers
+division,fractions,A fraction represents a division
+fractions,reduce-fraction,Simplifying requires understanding fractions
+divisibility,reduce-fraction,Reducing uses common divisors
+fractions,comparing-fractions,Must understand fractions to compare them
+least-common-multiple,comparing-fractions,Common denominators use the LCM
+fractions,fraction-multiplication,Must understand fractions first
+fractions,reciprocal,Reciprocal flips a fraction
+fraction-multiplication,fraction-division,Dividing fractions means multiplying
+reciprocal,fraction-division,Divide by multiplying by the reciprocal
+fraction-multiplication,of-means-multiply,'Of' means multiplying fractions
+addition,adding-decimals,Extends addition to decimals
+subtraction,subtracting-decimals,Extends subtraction to decimals
+multiplication,multiplying-decimals,Extends multiplication to decimals
+division,divide-decimals,Extends division to decimals
+fractions,fraction-decimals-percents,Decimals and percents represent fractions
+fraction-decimals-percents,equivalent-fractions-decimals-percents,Converting between the three forms
+fraction-decimals-percents,percents,Percent is a fraction of 100
+percents,percent-of,Must understand percents first
+of-means-multiply,percent-of,Percent of a number is multiplication
+percent-of,finding-percents,Finding percents builds on percent of
+percent-of,application: finding percentage of a number,Applied version of percent of
+percent-of,discount,Discount is a percent of a price
+subtracting-decimals,discount,Subtract the discount from the price
+fractions,rate,A rate is a ratio of quantities
+rate,rate-with-distance-and-time,Speed is a specific rate
+rate,proportion,Proportions compare equal rates
+fraction-multiplication,proportion,Solving proportions uses cross multiplication
+division,unit-conversion,Conversion uses multiplying and dividing
+measurement,unit-conversion,Need measurement units first
+unit-conversion,linear-area-volume-conversion,Extends conversion to area and volume
+surface-area-and-volume,linear-area-volume-conversion,Need area and volume concepts
+addition,perimeter,Perimeter is a sum of sides
+measurement,perimeter,Perimeter measures lengths
+multiplication,area-concept,Area counts unit squares by multiplying
+measurement,area-concept,Area is a measurement
+area-concept,area,Formulas build on the area concept
+division,meaning-of-pi,Pi is circumference divided by diameter
+properties-of-geometric-figures,meaning-of-pi,Need circle properties
+meaning-of-pi,circumference,Circumference formula uses pi
+multiplying-decimals,circumference,Computing with pi uses decimals
+meaning-of-pi,area-of-circle,Circle area formula uses pi
+area,area-of-circle,Extends area to circles
+exponents,area-of-circle,Formula squares the radius
+properties-of-geometric-figures,properties-of-solids,Solids extend plane figures
+area,surface-area-and-volume,Surface area sums face areas
+properties-of-solids,surface-area-and-volume,Need to know solid shapes
+properties-of-geometric-figures,isosceles-triangle,Isosceles is a triangle type
+isosceles-triangle,application: isosceles triangle,Applied version of isosceles triangle
+sum-of-interior-angles-triangle,application: isosceles triangle,Finding angles uses angle sum
+properties-of-geometric-figures,sum-of-interior-angles-triangle,Need triangle properties
+subtraction,sum-of-interior-angles-triangle,Missing angle found by subtraction
+sum-of-interior-angles-triangle,sum-of-interior-angles-more-than-3-sides,Polygons split into triangles
+multiplication,sum-of-interior-angles-more-than-3-sides,Formula (n-2) x 180
+properties-of-geometric-figures,supplementary-angles,Need angle basics
+subtraction,supplementary-angles,Find complement to 180 by subtraction
+supplementary-angles,transversals,Transversal angles are often supplementary
+properties-of-geometric-figures,triangle-inequality,Need triangle properties
+inequalities,triangle-inequality,Rule is stated as an inequality
+properties-of-geometric-figures,congruence,Congruence compares figures
+congruence,similar-triangles,Similarity generalizes congruence
+proportion,similar-triangles,Similar sides are proportional
+square-root,pythagorean-theorem,Finding a side needs square roots
+properties-of-geometric-figures,pythagorean-theorem,Need right triangle properties
+point-plotting,transformations-rotations,Rotations are done on coordinates
+congruence,transformations-rotations,Rotations preserve congruence
+integers,point-plotting,Coordinates include negative numbers
+point-plotting,application: read points,Reading points applies plotting
+point-plotting,application: compare points,Must locate points first
+ordering-numbers,application: compare points,Compare coordinates by ordering
+point-plotting,reading-graph,Reading graphs requires coordinates
+reading-graph,graph interpretation,Interpretation builds on reading graphs
+graph interpretation,graph-shape,Shape analysis needs interpretation
+percents,circle-graph,Circle graph sectors are percents
+reading-graph,circle-graph,Circle graph is a graph type
+ordering-numbers,stem-and-leaf-plot,Stem-and-leaf orders data
+multiplication,combinatorics,Counting principle uses multiplication
+fractions,probability,Probabilities are expressed as fractions
+combinatorics,probability,Count outcomes to compute probability
+division,mean,Mean divides the sum by the count
+ordering-numbers,median,Median requires ordering data
+mean,statistics,Mean is a basic statistic
+median,statistics,Median is a basic statistic
+mode,statistics,Mode is a basic statistic
+order-of-operations,algebra symbolization,Expressions follow order of operations
+algebra symbolization,symbolization-articulation,Articulating needs symbolization
+algebra symbolization,making-sense-of-expressions-and-equations,Need to write expressions first
+algebra symbolization,substitution,Substitute values into symbolic expressions
+substitution,evaluating-functions,Evaluating a function is substitution
+making-sense-of-expressions-and-equations,equation-concept,Equations are built from expressions
+making-sense-of-expressions-and-equations,algebraic-manipulation,Manipulating requires understanding expressions
+multiplying-positive-negative-numbers,algebraic-manipulation,Manipulation involves signed numbers
+equation-concept,equation-solving,Must understand equations to solve them
+algebraic-manipulation,equation-solving,Solving uses algebraic manipulation
+ordering-numbers,inequalities,Inequalities express order
+inequalities,inequality-solving,Must understand inequalities first
+equation-solving,inequality-solving,Same steps as equation solving
+order-of-operations,application: compare expressions,Evaluate expressions before comparing
+inequalities,application: compare expressions,Comparison uses inequality symbols
+addition,pattern-finding,Simple patterns are additive sequences
+pattern-finding,inducing-functions,Functions are induced from patterns
+algebra symbolization,inducing-functions,The rule is written symbolically
+rate,slope,Slope is a rate of change
+point-plotting,slope,Slope uses points on a plane
+slope,application: find slope in graph,Applied version of slope
+reading-graph,application: find slope in graph,Must read the graph
+slope,interpreting-linear-equations,Slope is a key part of linear equations
+evaluating-functions,interpreting-linear-equations,Linear equations are functions
