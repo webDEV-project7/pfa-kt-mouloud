@@ -1,0 +1,15 @@
+graine,proportion,compétence,lien faux retiré,prérequis restants,N,AUC DKT seul,AUC avec lien faux,AUC sans lien faux,effet du retrait
+9,15%,inducing-functions,pattern-finding,algebra symbolization,5046,0.537,0.577,0.573,-0.004
+9,15%,inequality-solving,"inequalities, equation-solving",aucun (DKT seul),2902,0.499,0.576,0.499,-0.077
+9,15%,probability,combinatorics,fractions,14603,0.51,0.519,0.533,0.015
+9,15%,transformations-rotations,congruence,aucun (DKT seul),1030,0.477,0.57,0.477,-0.093
+10,15%,inducing-functions,pattern-finding,aucun (DKT seul),4652,0.527,0.565,0.527,-0.038
+9,10%,inducing-functions,pattern-finding,algebra symbolization,5046,0.509,0.582,0.569,-0.013
+9,10%,probability,combinatorics,fractions,14603,0.494,0.553,0.553,-0.0
+10,10%,inducing-functions,pattern-finding,algebra symbolization,4652,0.512,0.59,0.581,-0.009
+9,25%,inducing-functions,pattern-finding,algebra symbolization,5046,0.506,0.567,0.56,-0.008
+9,25%,inequality-solving,"inequalities, equation-solving",aucun (DKT seul),2902,0.464,0.579,0.464,-0.114
+9,25%,probability,combinatorics,fractions,14603,0.486,0.553,0.554,0.0
+10,25%,inducing-functions,pattern-finding,aucun (DKT seul),4652,0.479,0.567,0.479,-0.088
+11,25%,inducing-functions,pattern-finding,algebra symbolization,5090,0.483,0.61,0.599,-0.011
+11,25%,inequality-solving,"inequalities, equation-solving",aucun (DKT seul),2880,0.599,0.548,0.599,0.052

@@ -1,0 +1,5 @@
+Réponses,Modèle,N,AUC,Accuracy
+Toutes,DKT seul,39652,0.5033,0.5396
+Toutes,Graphe LLM,39652,0.5388,0.5037
+Avec prérequis connu,DKT seul,35821,0.5127,0.5589
+Avec prérequis connu,Graphe LLM,35821,0.5484,0.5191

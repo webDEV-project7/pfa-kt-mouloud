@@ -1,0 +1,6 @@
+Cas,AUC globale,AUC moyenne par compétence,Couverture,Hasard >= LLM (globale),Hasard >= LLM (moyenne)
+DKT seul,0.5033,0.4934,0.0,,
+Graphe prompt 1,0.5388,0.5551,0.9034,0.59,0.32
+"Hasard, couverture prompt 1",0.5394,0.5503,0.9034,,
+Graphe prompt 2,0.5582,0.5707,0.9709,0.09,0.01
+"Hasard, couverture prompt 2",0.5427,0.5521,0.9709,,

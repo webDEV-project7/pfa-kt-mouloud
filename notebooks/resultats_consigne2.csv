@@ -1,0 +1,5 @@
+Cas,AUC,Écart-type,Couverture,Part des tirages >= LLM
+DKT seul,0.5033,,0.0,
+Graphe du LLM,0.5388,,0.9034,
+Graphe au hasard (131 liens),0.5296,0.0117,0.5779,0.19
+"Hasard, même couverture que le LLM",0.5394,0.0101,0.9034,0.59

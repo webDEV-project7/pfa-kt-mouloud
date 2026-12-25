@@ -1,0 +1,125 @@
+prerequis,competence
+addition,subtraction
+addition,multiplication
+multiplication,division
+addition,application: multi-column addition
+subtraction,application: multi-column subtraction
+multiplication,application: simple multiplication
+addition,simple-calculation
+subtraction,simple-calculation
+multiplication,simple-calculation
+division,simple-calculation
+simple-calculation,order-of-operations
+order-of-operations,application: order of operations
+ordering-numbers,number-line
+number-line,interpreting-numberline
+number-line,integers
+integers,multiplying-positive-negative-numbers
+multiplication,multiplying-positive-negative-numbers
+ordering-numbers,rounding
+multiplication,divisibility
+division,divisibility
+divisibility,prime-number
+multiplication,least-common-multiple
+divisibility,least-common-multiple
+multiplication,exponents
+exponents,scientific-notation
+exponents,square-root
+division,fractions
+fractions,reduce-fraction
+divisibility,reduce-fraction
+fractions,comparing-fractions
+least-common-multiple,comparing-fractions
+fractions,fraction-multiplication
+multiplication,fraction-multiplication
+fractions,reciprocal
+reciprocal,fraction-division
+fraction-multiplication,fraction-division
+fraction-multiplication,of-means-multiply
+fractions,fraction-decimals-percents
+fraction-decimals-percents,equivalent-fractions-decimals-percents
+reduce-fraction,equivalent-fractions-decimals-percents
+addition,adding-decimals
+subtraction,subtracting-decimals
+multiplication,multiplying-decimals
+division,divide-decimals
+fraction-decimals-percents,percents
+percents,finding-percents
+percents,percent-of
+of-means-multiply,percent-of
+multiplying-decimals,percent-of
+percent-of,application: finding percentage of a number
+percent-of,discount
+subtracting-decimals,discount
+fractions,proportion
+division,rate
+rate,rate-with-distance-and-time
+proportion,similar-triangles
+measurement,unit-conversion
+multiplication,unit-conversion
+unit-conversion,linear-area-volume-conversion
+area,linear-area-volume-conversion
+measurement,perimeter
+addition,perimeter
+measurement,area-concept
+area-concept,area
+multiplication,area
+area,surface-area-and-volume
+properties-of-geometric-figures,properties-of-solids
+properties-of-solids,surface-area-and-volume
+meaning-of-pi,circumference
+meaning-of-pi,area-of-circle
+area,area-of-circle
+properties-of-geometric-figures,isosceles-triangle
+isosceles-triangle,application: isosceles triangle
+properties-of-geometric-figures,congruence
+congruence,similar-triangles
+properties-of-geometric-figures,triangle-inequality
+properties-of-geometric-figures,sum-of-interior-angles-triangle
+sum-of-interior-angles-triangle,sum-of-interior-angles-more-than-3-sides
+supplementary-angles,transversals
+properties-of-geometric-figures,transformations-rotations
+point-plotting,transformations-rotations
+exponents,pythagorean-theorem
+square-root,pythagorean-theorem
+properties-of-geometric-figures,pythagorean-theorem
+number-line,point-plotting
+integers,point-plotting
+point-plotting,application: read points
+point-plotting,application: compare points
+point-plotting,reading-graph
+reading-graph,graph interpretation
+graph interpretation,graph-shape
+point-plotting,slope
+rate,slope
+slope,application: find slope in graph
+slope,interpreting-linear-equations
+equation-concept,interpreting-linear-equations
+algebra symbolization,symbolization-articulation
+algebra symbolization,making-sense-of-expressions-and-equations
+algebra symbolization,equation-concept
+order-of-operations,substitution
+substitution,evaluating-functions
+pattern-finding,inducing-functions
+algebra symbolization,inducing-functions
+order-of-operations,algebraic-manipulation
+integers,algebraic-manipulation
+equation-concept,equation-solving
+algebraic-manipulation,equation-solving
+ordering-numbers,inequalities
+inequalities,inequality-solving
+equation-solving,inequality-solving
+making-sense-of-expressions-and-equations,application: compare expressions
+substitution,application: compare expressions
+addition,mean
+division,mean
+ordering-numbers,median
+mean,statistics
+median,statistics
+mode,statistics
+ordering-numbers,stem-and-leaf-plot
+multiplication,combinatorics
+fractions,probability
+combinatorics,probability
+percents,circle-graph
+reading-graph,circle-graph

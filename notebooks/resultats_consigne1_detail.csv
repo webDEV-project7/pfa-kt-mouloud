@@ -1,0 +1,16 @@
+Compétence,N,Prérequis connus,AUC DKT,AUC graphe,Gain
+division,1344,multiplication,0.4179,0.6082,0.1903
+fraction-decimals-percents,652,fractions,0.4787,0.6088,0.1301
+integers,162,number-line,0.5439,0.6629,0.119
+rate,805,fractions,0.5168,0.627,0.1102
+proportion,3019,fraction-multiplication,0.4588,0.5557,0.0969
+comparing-fractions,334,fractions,0.5134,0.6082,0.0948
+transformations-rotations,1030,congruence,0.4773,0.5704,0.0932
+inequality-solving,2902,"inequalities, equation-solving",0.4987,0.5758,0.077
+equation-concept,1209,making-sense-of-expressions-and-equations,0.4808,0.5522,0.0714
+inducing-functions,5046,"pattern-finding, algebra symbolization",0.5371,0.5769,0.0398
+algebraic-manipulation,2904,"making-sense-of-expressions-and-equations, multiplying-positive-negative-numbers",0.558,0.5675,0.0094
+probability,14603,"fractions, combinatorics",0.5102,0.5187,0.0085
+divide-decimals,349,,0.4203,0.4203,0.0
+point-plotting,3482,,0.4367,0.4367,0.0
+least-common-multiple,1811,divisibility,0.5521,0.4366,-0.1154

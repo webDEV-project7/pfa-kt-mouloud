@@ -1,3 +1,4 @@
 .venv/
 req_py311.txt
 pykt-toolkit/data/assist2017/anonymized_full_release_competition_dataset.csv
+notebooks/rob_pred_*.npz
